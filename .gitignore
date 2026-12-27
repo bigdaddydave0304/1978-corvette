@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.pyc
+*.blend
+*.blend[0-9]
+.DS_Store
+.env*
+
+# not for this repo: car scans, photos, manual pages, check pictures
+/car-scans/
+/scans/
+*.pdf
+*.heic
+*.jpg
+*.jpeg

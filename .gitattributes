@@ -1,0 +1,4 @@
+# 3D files, stored as text: git doesn't compare, merge or change them
+*.glb.txt -diff -merge -text
+# written by a script
+cars/*/data/joins.js linguist-generated

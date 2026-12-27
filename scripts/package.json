@@ -1,0 +1,13 @@
+{
+  "name": "garage-scripts",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@eslint/js": "10.0.1",
+    "acorn": "^8.15.0",
+    "acorn-walk": "^8.3.4",
+    "eslint": "10.17.0",
+    "globals": "17.15.1",
+    "puppeteer-core": "^26.3.0"
+  }
+}
